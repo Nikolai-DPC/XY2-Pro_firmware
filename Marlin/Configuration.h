@@ -1290,7 +1290,7 @@
   #define DEFAULT_XJERK  8.0 //10.0->15.0
   #define DEFAULT_YJERK  8.0
   #define DEFAULT_ZJERK  0.4
-  #define DEFAULT_AJERK  8.0
+  #define DEFAULT_IJERK  8.0
   //#define DEFAULT_JJERK  0.3
   //#define DEFAULT_KJERK  0.3
   //#define DEFAULT_UJERK  0.3
